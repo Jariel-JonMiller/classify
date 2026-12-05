@@ -1,0 +1,45 @@
+{
+  "builder_name": "imagefolder",
+  "citation": "",
+  "config_name": "default",
+  "dataset_name": "utk_face",
+  "dataset_size": 4387121,
+  "description": "",
+  "download_checksums": {
+    "hf://datasets/pravsels/UTKFace@3f0ef3e0d0899c461b135d62562e2a681fa6f5da/shard_1_of_3.zip": {
+      "num_bytes": 596456474,
+      "checksum": null
+    },
+    "hf://datasets/pravsels/UTKFace@3f0ef3e0d0899c461b135d62562e2a681fa6f5da/shard_2_of_3.zip": {
+      "num_bytes": 578449820,
+      "checksum": null
+    },
+    "hf://datasets/pravsels/UTKFace@3f0ef3e0d0899c461b135d62562e2a681fa6f5da/shard_3_of_3.zip": {
+      "num_bytes": 258867255,
+      "checksum": null
+    }
+  },
+  "download_size": 1433773549,
+  "features": {
+    "image": {
+      "_type": "Image"
+    }
+  },
+  "homepage": "",
+  "license": "",
+  "size_in_bytes": 1438160670,
+  "splits": {
+    "train": {
+      "name": "train",
+      "num_bytes": 4387121,
+      "num_examples": 24106,
+      "dataset_name": "utk_face"
+    }
+  },
+  "version": {
+    "version_str": "0.0.0",
+    "major": 0,
+    "minor": 0,
+    "patch": 0
+  }
+}
