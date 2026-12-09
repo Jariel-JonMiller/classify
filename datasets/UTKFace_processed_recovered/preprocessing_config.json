@@ -1,0 +1,25 @@
+{
+    "image_size": [
+        128,
+        128
+    ],
+    "batch_size": 32,
+    "class_names": [
+        "child",
+        "adult"
+    ],
+    "class_mapping": {
+        "child": 0,
+        "adult": 1
+    },
+    "normalization": "pixel_values / 255",
+    "training_images": 19285,
+    "validation_images": 2400,
+    "testing_images": 2421,
+    "class_weights": {
+        "child": 2.6490384615,
+        "adult": 0.6163310962
+    },
+    "random_seed": 42,
+    "dataset_dir": "./datasets/UTKFace_processed_recovered"
+}

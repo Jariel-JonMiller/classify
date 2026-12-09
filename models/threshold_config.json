@@ -1,0 +1,9 @@
+{
+    "selected_threshold": 0.5,
+    "positive_class": "Adult",
+    "class_mapping": {
+        "Child": 0,
+        "Adult": 1
+    },
+    "selection_reason": "Selected based on validation performance, with the highest macro F1-score and Child F1-score among the compared thresholds."
+}

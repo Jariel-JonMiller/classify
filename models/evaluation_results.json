@@ -1,0 +1,46 @@
+{
+    "model": "CNN",
+    "test_images": 2421,
+    "correct_predictions": 2103,
+    "incorrect_predictions": 318,
+    "test_accuracy": 0.8686493184634448,
+    "selected_threshold": 0.5,
+    "classification_report": {
+        "Child": {
+            "precision": 0.6455696202531646,
+            "recall": 0.6710526315789473,
+            "f1-score": 0.6580645161290323,
+            "support": 456.0
+        },
+        "Adult": {
+            "precision": 0.9229583975346687,
+            "recall": 0.9145038167938931,
+            "f1-score": 0.9187116564417178,
+            "support": 1965.0
+        },
+        "accuracy": 0.8686493184634448,
+        "macro avg": {
+            "precision": 0.7842640088939166,
+            "recall": 0.7927782241864203,
+            "f1-score": 0.788388086285375,
+            "support": 2421.0
+        },
+        "weighted avg": {
+            "precision": 0.870711688554757,
+            "recall": 0.8686493184634448,
+            "f1-score": 0.8696182669404438,
+            "support": 2421.0
+        }
+    },
+    "confusion_matrix": [
+        [
+            306,
+            150
+        ],
+        [
+            168,
+            1797
+        ]
+    ],
+    "roc_auc": 0.8792129815633232
+}
